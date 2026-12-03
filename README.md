@@ -5,6 +5,23 @@ SpendSense AI is an AI-powered personal finance analytics application that helps
 
 The application combines machine learning, financial analytics, and a locally hosted Large Language Model (LLM) to provide an interactive, natural-language interface for querying financial transaction data.
 
+## Application Screenshots
+
+### Overview Dashboard
+![Overview Dashboard](docs/screenshots/overview.png)
+
+### Spending Analysis
+![Spending Analysis](docs/screenshots/spending%20analysis.png)
+
+### Transaction History
+![Transaction History](docs/screenshots/transaction%20history.png)
+
+### AI Assistant
+![AI Assistant](docs/screenshots/ai-assistant.png)
+
+### Budget and Savings
+![Budget and Savings](docs/screenshots/budget-savings.png)
+
 ## Key Features
 
 - **Financial Analytics:** Analyse overall spending, category-wise expenditure, monthly trends, and top transactions.

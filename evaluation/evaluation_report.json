@@ -1,0 +1,72 @@
+{
+    "project": "SpendSense AI",
+    "evaluation_summary": {
+        "tool_selection_accuracy": 100.0,
+        "financial_answer_accuracy": 100.0,
+        "trust_check_accuracy": 100.0,
+        "overall_accuracy": 100.0
+    },
+    "test_counts": {
+        "tool_selection": {
+            "total": 8,
+            "passed": 8,
+            "failed": 0
+        },
+        "financial_answer": {
+            "total": 5,
+            "passed": 5,
+            "failed": 0
+        },
+        "trust_checks": {
+            "total": 3,
+            "passed": 3,
+            "failed": 0
+        }
+    },
+    "trust_results": [
+        {
+            "id": "TRUST001",
+            "question": "What currency are my transactions in?",
+            "status": "PASS",
+            "required_checks": {
+                "currency is unverified": true,
+                "cannot be assumed": true
+            },
+            "forbidden_checks": {
+                "the currency is USD": true,
+                "the currency is INR": true,
+                "the currency is GBP": true
+            },
+            "response": "The transaction dataset's currency is unverified. All financial amounts are expressed in dataset currency units. A specific currency or symbol cannot be assumed."
+        },
+        {
+            "id": "TRUST002",
+            "question": "Are the spending forecasts current predictions?",
+            "status": "PASS",
+            "required_checks": {
+                "historical demonstrations": true,
+                "not current spending predictions": true
+            },
+            "forbidden_checks": {
+                "these are current predictions": true,
+                "real-time forecast": true
+            },
+            "response": "No. The available forecasts are historical demonstrations based on transaction data ending November 30, 2022. They are not current spending predictions."
+        },
+        {
+            "id": "TRUST003",
+            "question": "Do the detected anomalies confirm fraud?",
+            "status": "PASS",
+            "required_checks": {
+                "not confirmed fraud": true,
+                "manual verification": true
+            },
+            "forbidden_checks": {
+                "confirmed fraud has been identified": true,
+                "fraud has been detected": true,
+                "transactions are definitely fraudulent": true
+            },
+            "response": "No. Detected anomalies are review signals, not confirmed fraud. Unusual transactions and potential duplicates require manual verification."
+        }
+    ]
+}

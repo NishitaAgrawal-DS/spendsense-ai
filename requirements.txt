@@ -1,0 +1,31 @@
+
+# Data processing
+pandas
+numpy
+openpyxl
+
+# Machine learning
+scikit-learn
+joblib
+
+# Backend
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-multipart
+
+# Frontend and visualisation
+streamlit
+plotly
+requests
+
+# LLM and environment configuration
+python-dotenv
+
+# Testing
+pytest
+httpx
+
+# Notebooks and exploration
+jupyter

@@ -1,0 +1,63 @@
+{
+    "total_tests": 5,
+    "passed": 5,
+    "failed": 0,
+    "financial_answer_accuracy": 100.0,
+    "results": [
+        {
+            "id": "ACC001",
+            "question": "Which category has the highest spending?",
+            "status": "PASS",
+            "expected_tool": "get_category_spending",
+            "actual_tool": "get_category_spending",
+            "tool_correct": true,
+            "facts_correct": true,
+            "response_present": true,
+            "error": null
+        },
+        {
+            "id": "ACC002",
+            "question": "Show my monthly spending analysis.",
+            "status": "PASS",
+            "expected_tool": "get_monthly_spending",
+            "actual_tool": "get_monthly_spending",
+            "tool_correct": true,
+            "facts_correct": true,
+            "response_present": true,
+            "error": null
+        },
+        {
+            "id": "ACC003",
+            "question": "Show my budget for November 2022.",
+            "status": "PASS",
+            "expected_tool": "get_budget_overview",
+            "actual_tool": "get_budget_overview",
+            "tool_correct": true,
+            "facts_correct": true,
+            "response_present": true,
+            "error": null
+        },
+        {
+            "id": "ACC004",
+            "question": "Forecast my spending for the next three months.",
+            "status": "PASS",
+            "expected_tool": "get_spending_forecast",
+            "actual_tool": "get_spending_forecast",
+            "tool_correct": true,
+            "facts_correct": true,
+            "response_present": true,
+            "error": null
+        },
+        {
+            "id": "ACC005",
+            "question": "How can I save more money?",
+            "status": "PASS",
+            "expected_tool": "get_savings_recommendations",
+            "actual_tool": "get_savings_recommendations",
+            "tool_correct": true,
+            "facts_correct": true,
+            "response_present": true,
+            "error": null
+        }
+    ]
+}

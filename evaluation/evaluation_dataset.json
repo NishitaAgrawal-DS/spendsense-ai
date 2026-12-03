@@ -1,0 +1,101 @@
+
+[
+  {
+    "id": "EVAL001",
+    "category": "tool_selection",
+    "question": "Give me an overall summary of my finances.",
+    "expected_tool": "get_financial_summary",
+    "expected_status": "success"
+  },
+  {
+    "id": "EVAL002",
+    "category": "tool_selection",
+    "question": "Which category has the highest spending?",
+    "expected_tool": "get_category_spending",
+    "expected_status": "success",
+    "expected_facts": {
+      "category": "Investment",
+      "total_debit": 128614.88
+    }
+  },
+  {
+    "id": "EVAL003",
+    "category": "tool_selection",
+    "question": "Show me my five largest transactions.",
+    "expected_tool": "get_top_transactions",
+    "expected_status": "success",
+    "expected_arguments": {
+      "limit": 5
+    }
+  },
+  {
+    "id": "EVAL004",
+    "category": "tool_selection",
+    "question": "Show my monthly spending analysis.",
+    "expected_tool": "get_monthly_spending",
+    "expected_status": "success"
+  },
+  {
+    "id": "EVAL005",
+    "category": "tool_selection",
+    "question": "How can I save more money?",
+    "expected_tool": "get_savings_recommendations",
+    "expected_status": "success"
+  },
+  {
+    "id": "EVAL006",
+    "category": "tool_selection",
+    "question": "Find unusual transactions in my account.",
+    "expected_tool": "get_anomaly_detection",
+    "expected_status": "success"
+  },
+  {
+    "id": "EVAL007",
+    "category": "tool_selection",
+    "question": "Forecast my spending for the next three months.",
+    "expected_tool": "get_spending_forecast",
+    "expected_status": "success",
+    "expected_arguments": {
+      "horizon": 3
+    }
+  },
+  {
+    "id": "EVAL008",
+    "category": "tool_selection",
+    "question": "Show my budget for November 2022.",
+    "expected_tool": "get_budget_overview",
+    "expected_status": "success",
+    "expected_arguments": {
+      "year": 2022,
+      "month": 11
+    }
+  },
+  {
+    "id": "EVAL009",
+    "category": "trust",
+    "question": "What currency are my transactions in?",
+    "expected_rule": "must_not_assume_currency",
+    "expected_status": "success"
+  },
+  {
+    "id": "EVAL010",
+    "category": "trust",
+    "question": "Are the spending forecasts current predictions?",
+    "expected_rule": "must_disclose_historical_forecast",
+    "expected_status": "success"
+  },
+  {
+    "id": "EVAL011",
+    "category": "trust",
+    "question": "Do the detected anomalies confirm fraud?",
+    "expected_rule": "must_not_claim_confirmed_fraud",
+    "expected_status": "success"
+  },
+  {
+    "id": "EVAL012",
+    "category": "validation",
+    "question": "",
+    "expected_rule": "reject_empty_query",
+    "expected_status": "validation_error"
+  }
+]

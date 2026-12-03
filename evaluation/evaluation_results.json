@@ -1,0 +1,102 @@
+{
+    "total_tests": 8,
+    "passed": 8,
+    "failed": 0,
+    "tool_selection_accuracy": 100.0,
+    "results": [
+        {
+            "id": "EVAL001",
+            "question": "Give me an overall summary of my finances.",
+            "expected_tool": "get_financial_summary",
+            "actual_tool": "get_financial_summary",
+            "expected_arguments": {},
+            "actual_arguments": {},
+            "passed": true,
+            "error": null
+        },
+        {
+            "id": "EVAL002",
+            "question": "Which category has the highest spending?",
+            "expected_tool": "get_category_spending",
+            "actual_tool": "get_category_spending",
+            "expected_arguments": {},
+            "actual_arguments": {},
+            "passed": true,
+            "error": null
+        },
+        {
+            "id": "EVAL003",
+            "question": "Show me my five largest transactions.",
+            "expected_tool": "get_top_transactions",
+            "actual_tool": "get_top_transactions",
+            "expected_arguments": {
+                "limit": 5
+            },
+            "actual_arguments": {
+                "limit": 5
+            },
+            "passed": true,
+            "error": null
+        },
+        {
+            "id": "EVAL004",
+            "question": "Show my monthly spending analysis.",
+            "expected_tool": "get_monthly_spending",
+            "actual_tool": "get_monthly_spending",
+            "expected_arguments": {},
+            "actual_arguments": {},
+            "passed": true,
+            "error": null
+        },
+        {
+            "id": "EVAL005",
+            "question": "How can I save more money?",
+            "expected_tool": "get_savings_recommendations",
+            "actual_tool": "get_savings_recommendations",
+            "expected_arguments": {},
+            "actual_arguments": {},
+            "passed": true,
+            "error": null
+        },
+        {
+            "id": "EVAL006",
+            "question": "Find unusual transactions in my account.",
+            "expected_tool": "get_anomaly_detection",
+            "actual_tool": "get_anomaly_detection",
+            "expected_arguments": {},
+            "actual_arguments": {},
+            "passed": true,
+            "error": null
+        },
+        {
+            "id": "EVAL007",
+            "question": "Forecast my spending for the next three months.",
+            "expected_tool": "get_spending_forecast",
+            "actual_tool": "get_spending_forecast",
+            "expected_arguments": {
+                "horizon": 3
+            },
+            "actual_arguments": {
+                "horizon": 3
+            },
+            "passed": true,
+            "error": null
+        },
+        {
+            "id": "EVAL008",
+            "question": "Show my budget for November 2022.",
+            "expected_tool": "get_budget_overview",
+            "actual_tool": "get_budget_overview",
+            "expected_arguments": {
+                "year": 2022,
+                "month": 11
+            },
+            "actual_arguments": {
+                "year": 2022,
+                "month": 11
+            },
+            "passed": true,
+            "error": null
+        }
+    ]
+}
